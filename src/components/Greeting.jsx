@@ -1,12 +1,10 @@
-function Greeting(){
-    const date = new Date().toLocaleDateString();
-    const name = "Aravind"
+function Greeting(props){
+    
     return(
-        <div>
-            <h1>Welcome Home</h1>
-            <p>{name}</p>
-            <p>{date}</p>
-        </div>
+        <h1>
+            {props.timeOftheDay?"Morning":"Afternoon"}
+        </h1>
     )
+  
 }
 export default Greeting;
