@@ -68,10 +68,12 @@ function App() {
          <button onClick={addFriend}>Add a New Friend</button>
          <button onClick={removeFriend}>Remove Friend</button>
          <button onClick={ChangeName}>Change Name</button>
+         
         </>
         
     )
 }
+
 export default App;
 
 

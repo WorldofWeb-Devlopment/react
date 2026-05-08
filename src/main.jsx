@@ -5,11 +5,18 @@ import UserList from './components/UserList'
 import User from './components/Person'
 
 import App from './components/App'
+import Count from './components/Count'
+import Example from './components/Example'
+import Counter from './Practise/Counter'
+import ToDo from './Practise/ToDo'
 
 
 createRoot(document.getElementById('root')).render(
   <StrictMode>
-  <User/>
-  <App/>
+  {/* <User/> */}
+  {/* <App/> */}
+  {/* <Count/> */}
+  {/* <Counter/> */}
+  <ToDo/>
   </StrictMode>
 )
