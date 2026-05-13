@@ -9,6 +9,8 @@ import Count from './components/Count'
 import Example from './components/Example'
 import Counter from './Practise/Counter'
 import ToDo from './Practise/ToDo'
+import Profile from './Practise/profile'
+import Shopping from './Practise/Shopping'
 
 
 createRoot(document.getElementById('root')).render(
@@ -16,7 +18,9 @@ createRoot(document.getElementById('root')).render(
   {/* <User/> */}
   {/* <App/> */}
   {/* <Count/> */}
-  {/* <Counter/> */}
+  <Counter/>
   <ToDo/>
+  <Profile/>
+  <Shopping/>
   </StrictMode>
 )

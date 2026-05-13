@@ -3,15 +3,10 @@ import { useState } from "react";
 function ToDo(){
   const[list,setList] = useState([])
   const[name,setName] = useState("")
-  const[email,setEmail] = useState("")
-  const[age,setAge] = useState("")
-
   function handleClick(e){
    e.preventDefault();
-   setList([...list,{name,email,age}])
+   setList([...list,name])
    setName("");
-   setEmail("");
-   setAge("")
   }
   return(
     <>
@@ -21,23 +16,11 @@ function ToDo(){
     value={name}
     placeholder="Enter your Name"
     onChange={(e)=>setName(e.target.value)}/>
-     <label>Enter Your Email</label>
-    <input type="text"
-    value={email}
-    placeholder="Enter your Name"
-    onChange={(e)=>setEmail(e.target.value)}/>
-    <label>Enter Your Age</label>
-    <input type="text"
-    value={age}
-    placeholder="Enter Your Age",
-    onChange={(e)=>setAge(e.target.value)}/>
     <button>Submit</button>
    </form>
-       {list.map((item, index) => (
+       {list.map((name, index) => (
         <ul key={index}>
-          <li>Name: {item.name}</li>
-          <li>Email:{item.email}</li>
-          <li>Age:{item.age}</li>
+          <li>Name:{name}</li>
         </ul>
       ))}
     </>
