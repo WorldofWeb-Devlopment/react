@@ -6,7 +6,7 @@ import { FaComputer } from "react-icons/fa6";
 import StyleCard from "./Style";
 import ProfileCard from "./ProfileCard";
 import IconComponent from "./IconComponents";
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { use } from "react";
 
 function App() {
@@ -73,6 +73,9 @@ function App() {
         
     )
 }
+
+ 
+
 
 export default App;
 
